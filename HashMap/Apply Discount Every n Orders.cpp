@@ -1,6 +1,6 @@
 /*         Scroll down to see JAVA code also        */
 /*
-    MY YOUTUBE VIDEO ON THIS Qn : 
+    MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=FpPD_C2mmhM
     Company Tags                : will update soon
     Leetcode Link               : https://leetcode.com/problems/apply-discount-every-n-orders
 */
