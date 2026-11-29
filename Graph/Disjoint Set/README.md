@@ -99,5 +99,10 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Graph/Disjoint%20Set/Minimize%20Hamming%20Distance%20After%20Swap%20Operations.cpp"> Minimize Hamming Distance After Swap Operations(Leetcode - 1722)</a>
 				</td>
 			</tr>
+			<tr>
+        			<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Graph/Disjoint%20Set/Process%20Restricted%20Friend%20Requests.cpp"> Process Restricted Friend Requests (Leetcode - 2076)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
