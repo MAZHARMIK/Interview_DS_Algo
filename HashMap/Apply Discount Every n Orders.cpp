@@ -40,7 +40,7 @@ public:
 
         if(customer_number == n) {
             customer_number = 0;
-            bill -= bill * discount / 100;
+            bill = bill * ((100 - discount) / 100.0); //As per problem. used 100.0 for double
         }
 
         return bill;
@@ -77,7 +77,7 @@ class Cashier {
 
         if (customerNumber == n) {
             customerNumber = 0;
-            bill -= bill * discount / 100;
+            bill = bill * ((100 - discount) / 100.0); //As per problem. used 100.0 for double
         }
 
         return bill;
