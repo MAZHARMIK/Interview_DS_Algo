@@ -364,5 +364,10 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Mathematical/Minimum%20Moves%20to%20Equal%20Array%20Elements.cpp"> Minimum Moves to Equal Array Elements (Leetcode - 453) </a>
 				</td>
 			</tr>
+			<tr>
+       			<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Mathematical/Ugly%20Number%20III.cpp"> Ugly Number III (Leetcode - 1201) </a>
+				</td>
+			</tr>
 		</tbody>
 </table>
