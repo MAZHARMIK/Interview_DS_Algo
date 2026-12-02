@@ -104,5 +104,10 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Graph/Disjoint%20Set/Process%20Restricted%20Friend%20Requests.cpp"> Process Restricted Friend Requests (Leetcode - 2076)</a>
 				</td>
 			</tr>
+			<tr>
+        			<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Graph/Disjoint%20Set/Smallest%20String%20With%20Swaps.cpp"> Smallest String With Swaps (Leetcode - 1202)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
