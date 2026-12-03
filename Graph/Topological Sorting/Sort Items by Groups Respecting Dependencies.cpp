@@ -1,7 +1,7 @@
 /*     Scroll below to see JAVA code also    */
 /*
       MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=Uu03ktYBWMY
-      Company Tags                : <Soon>
+      Company Tags                : Google, Amazon, Facebook, Microsoft
       Leetcode Link               : https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
 */
 
