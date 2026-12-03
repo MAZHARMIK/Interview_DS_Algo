@@ -1,3 +1,4 @@
+/*     Scroll below to see JAVA code also    */
 /*
       MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=Uu03ktYBWMY
       Company Tags                : <Soon>
@@ -19,8 +20,11 @@ After summing up all, the biggest term is O(n^2)
 Hence worst case TC = O(n^2) Hope this helps. 
 I will definitely cover TC in my videos further Thanks a lot ❤️😇
 */
-**************************************** C++ ****************************************
-//Using Topological sort of items and groups
+
+/************************************************************ C++ ************************************************************/
+//Approach - Using Topological sort of items and groups
+//T.C: O(n + m + E), where E = total number of dependencies, i.e. the sum of beforeItems[i].size()
+//S.C: O(n + m + E)
 class Solution {
 public:
     vector<int> topoSort(unordered_map<int, vector<int>>& adj, vector<int>& indegree)  {
@@ -119,7 +123,10 @@ public:
 };
 
 
-**************************************** JAVA ****************************************
+/************************************************************ JAVA ************************************************************/
+//Approach - Using Topological sort of items and groups
+//T.C: O(n + m + E), where E = total number of dependencies, i.e. the sum of beforeItems[i].size()
+//S.C: O(n + m + E)
 class Solution {
     public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
         
