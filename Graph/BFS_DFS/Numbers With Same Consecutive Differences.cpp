@@ -78,3 +78,38 @@ public:
         return result;
     }
 };
+
+
+//BEHECHOD FIRST TIME LIKH RAHA HU , PULL REQUEST VGRA SAMAJH HI NAHI AA RAHA KYA HAI N ALL 
+// BOHT BAKCHODI HAI , DEKHTE HAI ISS BAAR CODE SAVE HOTA HAI KYA
+class Solution {
+public:
+    vector<string>v;
+
+    void recursion(int i,int& n, int& k, int pos){
+        
+        while(pos<n+1){
+            
+            for(int j=-9;j<=9;j++){
+                int alp = i + j*k;
+                if((alp>=0)&&(alp<=9)){
+                    //add it in the vector string 
+                    //we are taking string because we cannot add digit by digit
+                    //so we will do v[pos] + "alp";like this
+                    //then after finally getting the vactor<string>
+                    // we will convert it into vector<int> easily
+                    pos++;
+                    recursion(alp,n,k,pos+1);
+                }
+
+            }
+        }
+        return;
+
+    }
+    vector<int> numsSameConsecDiff(int n, int k) {
+        for(int i=1;i<9;i++){
+            recursion(i,n,k,1);
+        }
+    }
+};
