@@ -1,6 +1,6 @@
 /*     Scroll below to see JAVA code also   */
 /*
-    MY YOUTUBE VIDEO ON THIS Qn : 
+    MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=hh7lH7hJmxQ
     Company Tags                : will update later
     Leetcode Link               : https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/
 */
