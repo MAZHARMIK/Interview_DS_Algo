@@ -409,5 +409,10 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Greedy/Maximum%20Number%20of%20Items%20From%20Sale%20II.cpp"> Maximum Number of Items From Sale II (Leetcode - 3947)</a>
 				</td>
 			</tr>
+			<tr>
+        		<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Greedy/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters.cpp"> Minimum Number of Food Buckets to Feed the Hamsters (Leetcode - 2086)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
