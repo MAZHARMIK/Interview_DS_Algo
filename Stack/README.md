@@ -211,5 +211,11 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Stack/Replace%20Non-Coprime%20Numbers%20in%20Array.cpp"> Replace Non-Coprime Numbers in Array (Leetcode - 2197)</a>
 				</td>
 			</tr>
+			<tr>
+        			<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Stack/Resulting%20String%20After%20Adjacent%20Removals.cpp"> Resulting String After Adjacent Removals
+ (Leetcode - 3561)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
