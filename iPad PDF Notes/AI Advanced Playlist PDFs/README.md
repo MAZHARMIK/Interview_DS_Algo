@@ -119,7 +119,7 @@ This repo contains the **PDF notes** for the videos in the playlist. These will 
 
 <tr>
 <td width="200">
-<img src="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/iPad%20PDF%20Notes/AI%20Advanced%20Playlist%20PDFs/Thumbnails/768AB19C-035E-45D9-878A-6EB68B342EE4.jpg" width="180"/>
+<img src="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/iPad%20PDF%20Notes/AI%20Advanced%20Playlist%20PDFs/Thumbnails/Advanced%20AI%20Playlist%20-%20Video%20-%2010.jpg" width="180"/>
 </td>
 <td>
 
