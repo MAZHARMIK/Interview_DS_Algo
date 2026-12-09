@@ -59,6 +59,7 @@
 | [Count the Number of Special Characters II (Leetcode - 3121)](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/HashMap/Count%20the%20Number%20of%20Special%20Characters%20II.cpp) |
 | [Evaluate the Bracket Pairs of a String (Leetcode - 1807)](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/HashMap/Evaluate%20the%20Bracket%20Pairs%20of%20a%20String.cpp) |
 | [Apply Discount Every n Orders (Leetcode - 1357)](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/HashMap/Apply%20Discount%20Every%20n%20Orders.cpp) |
+| [Match Substring After Replacement (Leetcode - 2301)](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/HashMap/Match%20Substring%20After%20Replacement.cpp) |
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=3&section=header)
 
