@@ -414,5 +414,11 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Greedy/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters.cpp"> Minimum Number of Food Buckets to Feed the Hamsters (Leetcode - 2086)</a>
 				</td>
 			</tr>
+			<tr>
+        		<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Greedy/Subsequence%20After%20One%20Replacement.cpp"> Subsequence After One Replacement
+ (Leetcode - 3983)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
