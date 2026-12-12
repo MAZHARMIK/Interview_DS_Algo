@@ -420,5 +420,10 @@
  (Leetcode - 3983)</a>
 				</td>
 			</tr>
+			<tr>
+        		<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Greedy/Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement.cpp"> Maximum Product of Three Elements After One Replacement (Leetcode - 3732)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
