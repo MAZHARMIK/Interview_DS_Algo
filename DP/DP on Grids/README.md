@@ -84,5 +84,10 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/DP/DP%20on%20Grids/Twisted%20Mirror%20Path%20Count.cpp"> Twisted Mirror Path Count (Leetcode - 3665)</a>
 				</td>
 			</tr>
+			<tr>
+         		<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/DP/DP%20on%20Grids/Count%20Fertile%20Pyramids%20in%20a%20Land.cpp"> Count Fertile Pyramids in a Land (Leetcode - 2088)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
