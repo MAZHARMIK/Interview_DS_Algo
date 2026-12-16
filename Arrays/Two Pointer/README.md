@@ -164,5 +164,10 @@
 					  <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Arrays/Two%20Pointer/Maximum%20Distance%20Between%20a%20Pair%20of%20Values.cpp"> Maximum Distance Between a Pair of Values (Leetcode - 1855)</a>
 					</td>
       			</tr>
+				<tr>
+          			<td>
+					  <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Arrays/Two%20Pointer/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element.cpp"> Longest Non-Decreasing Subarray After Replacing at Most One Element (Leetcode - 3738)</a>
+					</td>
+      			</tr>
 		</tbody>
 </table>
