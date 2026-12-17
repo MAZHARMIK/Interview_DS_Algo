@@ -169,5 +169,10 @@
 					  <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Arrays/Two%20Pointer/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element.cpp"> Longest Non-Decreasing Subarray After Replacing at Most One Element (Leetcode - 3738)</a>
 					</td>
       			</tr>
+				<tr>
+          			<td>
+					  <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Arrays/Two%20Pointer/Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element.cpp"> Longest Arithmetic Sequence After Changing At Most One Element (Leetcode - 3872)</a>
+					</td>
+      			</tr>
 		</tbody>
 </table>
