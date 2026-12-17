@@ -3,6 +3,8 @@
 	    MY YOUTUBE VIDEO ON THIS Qn   : 
     	Company Tags  		            : Will update later
     	Leetcode Link 		            : https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element
+		
+		Similar Problem - Longest Non-Decreasing Subarray After Replacing at Most One Element | Leetcode 3738 - https://www.youtube.com/watch?v=uUdlL4jlhHE
 */
 
 
