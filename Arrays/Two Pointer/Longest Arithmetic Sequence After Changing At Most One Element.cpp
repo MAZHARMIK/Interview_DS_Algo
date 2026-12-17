@@ -14,7 +14,7 @@ class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
         int n = nums.size();
-        int result = min(n, 3);
+        int result = 3; //4 <= nums.length <= 10^5
 
         int len = 2;
         for (int i = 2; i < n; i++) {
@@ -58,7 +58,7 @@ public:
 class Solution {
     public int longestArithmetic(int[] nums) {
         int n = nums.length;
-        int result = Math.min(n, 3);
+        int result = 3; //4 <= nums.length <= 10^5
 
         int len = 2;
         for (int i = 2; i < n; i++) {
