@@ -17,6 +17,7 @@ public:
         int result = 3; //4 <= nums.length <= 10^5
 
         int len = 2;
+		//Explore +1 cases in existing Aritthmeit subarrays
         for (int i = 2; i < n; i++) {
             if (nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2])
                 len++;
@@ -25,6 +26,7 @@ public:
             result = max(result, min(n, len + 1));
         }
 
+		//Explore merge cases
         for (int i = 1; i + 1 < n; i++) {
             int gap = nums[i + 1] - nums[i - 1];
             if (gap % 2 != 0) 
@@ -61,6 +63,7 @@ class Solution {
         int result = 3; //4 <= nums.length <= 10^5
 
         int len = 2;
+		//Explore +1 cases in existing Aritthmeit subarrays
         for (int i = 2; i < n; i++) {
             if (nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2])
                 len++;
@@ -69,6 +72,7 @@ class Solution {
             result = Math.max(result, Math.min(n, len + 1));
         }
 
+		//Explore merge cases
         for (int i = 1; i + 1 < n; i++) {
             int gap = nums[i + 1] - nums[i - 1];
             if (gap % 2 != 0)
