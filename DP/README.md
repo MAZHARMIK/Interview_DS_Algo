@@ -815,5 +815,10 @@ Scramble String (Leetcode-87) (Memoized) </a>
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/DP/Maximize%20Consecutive%20Elements%20in%20an%20Array%20After%20Modification.cpp"> Maximize Consecutive Elements in an Array After Modification (Leetcode - 3041)</a>
 				</td>
 			</tr>
+			</tr>
+        		<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/DP/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays.cpp"> Minimum Cost to Divide Array Into Subarrays (Leetcode - 3500)</a>
+				</td>
+			</tr>
 		</tbody>
 </table>
