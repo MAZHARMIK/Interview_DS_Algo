@@ -1,6 +1,6 @@
 /*        SCROLL BELOW TO SEE JAVA CODE AS WELL                */
 /*
-    MY YOUTUBE VIDEO ON THIS Qn : 
+    MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=2uePsQzMDnA
     Company Tags                : Will update later
     Leetcode Link               : https://leetcode.com/problems/sum-of-subarray-ranges
 */
