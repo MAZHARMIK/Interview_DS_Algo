@@ -3,6 +3,7 @@
     MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=HRQB7-D2bi0
     Company Tags                : Facebook, Amazon, Google
     Leetcode Link               : https://leetcode.com/problems/sum-of-subarray-minimums/
+    Similar Problem             : https://leetcode.com/problems/sum-of-subarray-ranges
 */
 
 
@@ -51,7 +52,6 @@ If we used the strictly less definition for both PLE and NLE, then A[s] and A[s'
 and NLE for both A[m1] and A[m2]. m1 will count [r1, r2] and m2 will count [r2, r3], but
 both will count [r1, r3]. To avoid this, notice our definition of NLE is less than or equal.
 So that means NLE of A[m1] is A[m2]. This means [r1, r3] is only counted once.
-*/
 */
 
 //Approach-2
