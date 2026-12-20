@@ -1,9 +1,9 @@
 /*        SCROLL BELOW TO SEE JAVA CODE AS WELL                */
 /*
-    MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=HRQB7-D2bi0
-    Company Tags                : Facebook, Amazon, Google
-    Leetcode Link               : https://leetcode.com/problems/sum-of-subarray-minimums/
-    Similar Problem             : https://leetcode.com/problems/sum-of-subarray-ranges
+    MY YOUTUBE VIDEO ON THIS Qn     : https://www.youtube.com/watch?v=HRQB7-D2bi0
+    Company Tags                    : Facebook, Amazon, Google
+    Leetcode Link                   : https://leetcode.com/problems/sum-of-subarray-minimums/
+    Similar Problem(Leetcode 2104)  : https://www.youtube.com/watch?v=2uePsQzMDnA
 */
 
 
