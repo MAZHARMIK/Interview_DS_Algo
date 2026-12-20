@@ -1,3 +1,4 @@
+/*        SCROLL BELOW TO SEE JAVA CODE AS WELL                */
 /*
     MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=HRQB7-D2bi0
     Company Tags                : Facebook, Amazon, Google
@@ -91,7 +92,7 @@ public:
             if(st.empty()) {
                 result[i] = n;
             } else {
-                while(!st.empty() && arr[st.top()] >= arr[i]) //non-strictly less
+                while(!st.empty() && arr[st.top()] >= arr[i]) //non-strictly less (Why ? See Video 35:42 and 45:24)
                     st.pop();
                 
                 result[i] = st.empty() ? n : st.top();
@@ -185,7 +186,7 @@ public class Solution {
         Stack<Integer> st = new Stack<>();
 
         for (int i = n - 1; i >= 0; i--) {
-            while (!st.isEmpty() && arr[st.peek()] >= arr[i]) {
+            while (!st.isEmpty() && arr[st.peek()] >= arr[i]) { 
                 st.pop();
             }
 
