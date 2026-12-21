@@ -1,6 +1,6 @@
 /*     Scroll below to see JAVA code also        */
 /*
-    MY YOUTUBE VIDEO ON THIS QN : 
+    MY YOUTUBE VIDEO ON THIS QN : https://www.youtube.com/watch?v=dmrOq52UrYI
     Company Tags                : will update later
     Leetcode Link               : https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
 */
