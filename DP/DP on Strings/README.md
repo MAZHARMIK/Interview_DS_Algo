@@ -63,5 +63,10 @@
                 <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/DP/DP%20on%20Strings/Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings.cpp"> Maximum Number of Non-overlapping Palindrome Substrings (Leetcode - 2472) </a>
             </td>
         </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/DP/DP%20on%20Strings/Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings.cpp"> Check if an Original String Exists Given Two Encoded Strings (Leetcode - 2060) </a>
+            </td>
+        </tr>
     </tbody>
 </table>
