@@ -117,6 +117,7 @@ Each row links straight to its C++ solution. Sorted in curated study order — s
 | `2452` | Words Within Two Edits of Dictionary | [Code](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/strings/Words%20Within%20Two%20Edits%20of%20Dictionary.cpp) |
 | `3499` | Maximize Active Section with Trade I | [Code](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/strings/Maximize%20Active%20Section%20with%20Trade%20I.cpp) |
 | `3863`  |Minimum Operations to Sort a String | [Code](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/strings/Minimum%20Operations%20to%20Sort%20a%20String.cpp) |
+| `2262`  |Total Appeal of A String | [Code](https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/strings/Total%20Appeal%20of%20A%20String.cpp) |
 
 ---
 
