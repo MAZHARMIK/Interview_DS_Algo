@@ -248,6 +248,17 @@ This repo contains the **PDF notes** for the videos in the playlist. These will 
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=EXEof0DDQsQ) 🎬 [YouTube Video Link](https://www.youtube.com/watch?v=EXEof0DDQsQ)
 </td>
 </tr>
+
+<tr>
+<td width="200">
+<img src="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/iPad%20PDF%20Notes/AI%20Advanced%20Playlist%20PDFs/Thumbnails/Advanced%20AI%20Playlist%20-%20Video%20-%2022.PNG" width="180"/>
+</td>
+<td>
+
+### Video 22: Make Your AI Agent an MCP Client | Use MCP Tools Inside Your Agent | Advanced AI Playlist | codestorywithMIK
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=WnO93TCbISM) 🎬 [YouTube Video Link](https://www.youtube.com/watch?v=WnO93TCbISM)
+</td>
+</tr>
 </table>
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:2C5364&height=3&section=header)
