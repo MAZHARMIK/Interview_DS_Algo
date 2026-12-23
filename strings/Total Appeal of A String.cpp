@@ -1,6 +1,6 @@
 /*     Scroll below to see JAVA code also    */
 /*
-    MY YOUTUBE VIDEO ON THIS Qn : 
+    MY YOUTUBE VIDEO ON THIS Qn : https://www.youtube.com/watch?v=kwDe3UD6wVU
     Company Tags                : will update soon
     Leetcode Link               : https://leetcode.com/problems/total-appeal-of-a-string
     Key Concept Similar to      : https://www.youtube.com/watch?v=2uePsQzMDnA (Sum of Subarray Ranges | Leetcode 2104)
