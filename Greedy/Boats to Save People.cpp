@@ -30,3 +30,39 @@ public:
         return boats;
     }
 };
+
+/* 
+Using counting sort
+TC: O(n + limit) = O(n)
+SC: O(limit) = O(n)
+*/
+
+class Solution {
+public:
+    int numRescueBoats(vector<int>& people, int limit) {
+        // Counting Sort
+        vector<int> count(limit + 1, 0);
+        for (int p : people)
+            count[p]++;
+
+        // Add people back into the array
+        int idx = 0;
+        for (int val = 1; val < count.size(); val++) {
+            while (count[val]--)
+                people[idx++] = val;
+        }
+
+        // Greedy approach
+        int ans = 0;
+        int l = 0, r = people.size() - 1;
+
+        while (l <= r) {
+            if (people[l] + people[r] > limit)
+                r--;
+            else
+                l++, r--;
+            ans++;
+        }
+        return ans;
+    }
+};
