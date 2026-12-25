@@ -369,5 +369,10 @@
 					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Mathematical/Ugly%20Number%20III.cpp"> Ugly Number III (Leetcode - 1201) </a>
 				</td>
 			</tr>
+			<tr>
+       			<td>
+					<a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Mathematical/Bulb%20Switcher%20II.cpp"> Bulb Switcher II (Leetcode - 672) </a>
+				</td>
+			</tr>
 		</tbody>
 </table>
