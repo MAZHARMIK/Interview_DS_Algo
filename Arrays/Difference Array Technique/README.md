@@ -54,5 +54,10 @@
 					  <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Arrays/Difference%20Array%20Technique/Minimum%20Moves%20to%20Make%20Array%20Complementary.cpp"> Minimum Moves to Make Array Complementary (Leetcode - 1674)</a>
 				   </td>
       			</tr>
+				<tr>
+          			<td>
+					  <a href="https://github.com/MAZHARMIK/Interview_DS_Algo/blob/master/Arrays/Difference%20Array%20Technique/Minimum%20Lights%20to%20Illuminate%20a%20Road.cpp"> Minimum Lights to Illuminate a Road (Leetcode - 3964)</a>
+				   </td>
+      			</tr>
 		</tbody>
 </table>
