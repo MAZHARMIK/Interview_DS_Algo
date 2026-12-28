@@ -16,7 +16,7 @@ public:
     int minLights(vector<int>& lights) {
         int n = lights.size();
 
-        vector<int> diff(n+1, 0);  // Initialize the difference array
+        vector<int> diff(n, 0);  // Initialize the difference array
 
         //Apply range updates using the lights array
         for(int i = 0; i < n; i++) {
@@ -25,7 +25,8 @@ public:
                 int R = min(n-1, i + lights[i]);
 
                 diff[L]   += 1;
-                diff[R+1] -= 1;
+                if(R+1 < n)
+                    diff[R+1] -= 1;
             }
         }
 
@@ -63,7 +64,7 @@ class Solution {
     public int minLights(int[] lights) {
         int n = lights.length;
 
-        int[] diff = new int[n + 1];
+        int[] diff = new int[n];
 
         // Apply range updates using the lights array
         for (int i = 0; i < n; i++) {
@@ -72,7 +73,8 @@ class Solution {
                 int R = Math.min(n - 1, i + lights[i]);
 
                 diff[L] += 1;
-                diff[R + 1] -= 1;
+                if(R+1 < n)
+                    diff[R + 1] -= 1;
             }
         }
 
