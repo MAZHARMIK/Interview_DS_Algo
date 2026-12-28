@@ -34,7 +34,7 @@ public:
 
 
 //Approach-2 (Using same concept of "Sum Of Subarray Minimums - Leetcode-907 - https://www.youtube.com/watch?v=HRQB7-D2bi0)
-//T.C : O(n^2)
+//T.C : O(n)
 //S.C : O(1)
 class Solution {
 public:
